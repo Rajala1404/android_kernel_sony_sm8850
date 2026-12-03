@@ -134,6 +134,8 @@ source "$(KCONFIG_EXT_PREFIX)drivers/virtio/Kconfig"
 
 source "$(KCONFIG_EXT_PREFIX)init/Kconfig"
 
+source "$(KCONFIG_EXT_PREFIX)kernel/fels/Kconfig"
+
 source "$(KCONFIG_EXT_PREFIX)kernel/sched/walt/Kconfig"
 
 source "$(KCONFIG_EXT_PREFIX)kernel/trace/Kconfig"
