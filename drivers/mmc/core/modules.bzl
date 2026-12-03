@@ -9,7 +9,7 @@ def register_modules(registry):
         ],
         deps = [
             "kernel/fels/fels",
-            "//vendor/sony/pdx267:fels_headers",
-            "//vendor/sony/pdx267:fels_uapi_headers",
+            "//vendor/sony/sm8850:fels_headers",
+            "//vendor/sony/sm8850:fels_uapi_headers",
         ],
     )

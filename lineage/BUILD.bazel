@@ -1,4 +1,4 @@
-load("//vendor/sony/pdx267:repo_paths.bzl", "modules_label", "soc_label")
+load("//vendor/sony/sm8850:repo_paths.bzl", "modules_label", "soc_label")
 load(":lineage-dist.bzl", "pdx267_lineage_dist")
 
 # 416 vendor modules installed by the native dist target.

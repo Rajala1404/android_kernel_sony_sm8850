@@ -1,8 +1,8 @@
 """Canonical paths relative to kernel/platform/kernel-6.12."""
 
-SOC_REPO_PATH = "vendor/sony/pdx267"
-MODULES_REPO_PATH = "vendor/sony/pdx267-modules"
-DEVICETREES_REPO_PATH = "vendor/sony/pdx267-devicetrees"
+SOC_REPO_PATH = "vendor/sony/sm8850"
+MODULES_REPO_PATH = "vendor/sony/sm8850-modules"
+DEVICETREES_REPO_PATH = "vendor/sony/sm8850-devicetrees"
 
 def soc_label(target):
     """Label in the platform package."""

@@ -193,7 +193,7 @@ hermetic_genrule(
     name = "kconfig.msm.generated",
     srcs = glob(["**/Kconfig*"]),
     outs = ["Kconfig.ext"],
-    cmd = "KCONFIG_EXT_PREFIX=vendor/sony/pdx267/ $(location flatten_kconfig.sh) $(location Kconfig.msm) >$@",
+    cmd = "KCONFIG_EXT_PREFIX=vendor/sony/sm8850/ $(location flatten_kconfig.sh) $(location Kconfig.msm) >$@",
     tools = ["flatten_kconfig.sh"],
 )
 

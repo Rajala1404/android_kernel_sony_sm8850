@@ -1,7 +1,7 @@
 ################################################################################
 ## Inheriting configs from ACK
-. "${ROOT_DIR}/vendor/sony/pdx267/build.config.common"
-. "${ROOT_DIR}/vendor/sony/pdx267/build.config.aarch64"
+. "${ROOT_DIR}/vendor/sony/sm8850/build.config.common"
+. "${ROOT_DIR}/vendor/sony/sm8850/build.config.aarch64"
 
 ################################################################################
 ## Variant setup
@@ -9,8 +9,8 @@ MSM_ARCH=gen3auto
 VARIANTS=(consolidate perf)
 [ -z "${VARIANT}" ] && VARIANT=perf
 
-if [ -e "${ROOT_DIR}/vendor/sony/pdx267" ] && [ "${KERNEL_DIR}" = "common" ]; then
-	KERNEL_DIR="vendor/sony/pdx267"
+if [ -e "${ROOT_DIR}/vendor/sony/sm8850" ] && [ "${KERNEL_DIR}" = "common" ]; then
+	KERNEL_DIR="vendor/sony/sm8850"
 fi
 
 ABL_SRC=bootable/bootloader/edk2

@@ -8,7 +8,7 @@ def define_qcom_dtb_setup():
         out = "build.config.qcom.dtbs",
         content = [
             "KERNEL_DIR=common",
-            "SOC_DIR=vendor/sony/pdx267",
+            "SOC_DIR=vendor/sony/sm8850",
             "export DTC_INCLUDE=${ROOT_DIR}/${SOC_DIR}/include",
             "BOOT_IMAGE_HEADER_VERSION=4",
             "BUILD_INIT_BOOT_IMG=1",
