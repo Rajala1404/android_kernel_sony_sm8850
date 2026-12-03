@@ -1,7 +1,7 @@
 ################################################################################
 ## Inheriting configs from ACK
-. ${ROOT_DIR}/vendor/sony/sm8850/build.config.common
-. ${ROOT_DIR}/vendor/sony/sm8850/build.config.aarch64
+. ${ROOT_DIR}/${SOC_DIR}/build.config.common
+. ${ROOT_DIR}/${SOC_DIR}/build.config.aarch64
 
 ################################################################################
 ## Variant setup
