@@ -48,7 +48,7 @@ def define_signing_keys():
         tools = ["//prebuilts/build-tools:openssl"],
         cmd = """
           $(location //prebuilts/build-tools:openssl) req -new -nodes -utf8 -sha256 -days 36500 \
-            -batch -x509 -config $(location //msm-kernel:certs/qcom_x509.genkey) \
+            -batch -x509 -config $(location :certs/qcom_x509.genkey) \
             -outform PEM -out "$@" -keyout "$@"
         """,
     )
@@ -60,7 +60,7 @@ def define_signing_keys():
         tools = ["//prebuilts/build-tools:openssl"],
         cmd = """
           $(location //prebuilts/build-tools:openssl) req -new -nodes -utf8 -newkey rsa:1024 -days 36500 \
-            -batch -x509 -config $(location //msm-kernel:certs/qcom_x509.genkey) \
+            -batch -x509 -config $(location :certs/qcom_x509.genkey) \
             -outform PEM -out $(location verity_cert.pem) -keyout $(location verity_key.pem)
         """,
     )
