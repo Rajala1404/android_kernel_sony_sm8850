@@ -14,6 +14,9 @@ def define_qcom_dtb_setup():
             "BUILD_INIT_BOOT_IMG=1",
             "LZ4_RAMDISK=1",
             "PAGE_SIZE=4096",
+            # Lay out dtbo.img like the legacy build (build.config.msm.common)
+            # and the stock firmware do, instead of mkdtimg's 2048 default.
+            'MKDTIMG_FLAGS="--page_size=${PAGE_SIZE}"',
             "BASE_ADDRESS=0x80000000",
             "VENDOR_BOOTCONFIG+='androidboot.first_stage_console=1 androidboot.hardware=qcom_kp'",
             'DTC_FLAGS="-@"',
